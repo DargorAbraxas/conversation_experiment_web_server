@@ -1,0 +1,5 @@
+generated_audios
+__pycache__
+.python-version
+db.sqlite3
+voice_model

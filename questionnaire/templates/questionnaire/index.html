@@ -1,0 +1,54 @@
+{% extends "questionnaire/base.html" %}
+
+{% block header %}
+  <h1>{% block title %}Welcome{% endblock %}</h1>
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="title">Try the conversation system</h1>
+    <div class="consent-container">
+        <p>You can engage in conversations <em><strong>artificial inteligence based conversation bots</strong></em> designed to simulate the characteristics and communication styles of well-known public figures.</p>
+        <h3 class="title">Please follow the instructions below to ensure a smooth experience: </h3>
+        <ol>
+            <li>
+                It is recommended to use the Google Chrome browser. If you do not have it installed, you can download it <a href="https://www.google.com/chrome/">here</a>.
+            </li>
+            <li class="no-skip">
+                <p>The study requires you to use your microphone (for voice input and recording), please follow these steps to allow microphone access:</p>
+                <ul class="consent-list">
+                    <li class="consent-option">
+                        When you first reach the part of the survey that requires microphone access, a pop-up should appear at the top of your screen asking for permission to use your microphone. Click the "Allow" button to enable microphone access. This will allow the survey application to use your microphone.
+                    </li>
+                    <li class="no-bullet">
+                        <p>Or</p>
+                    </li>
+                    <li class="consent-option wide-option">
+                        If the pop-up does not appear, or if you accidentally blocked microphone access, follow these steps:
+                        <ol class="alternative">
+                            <li>
+                                <p>To the right of the address bar, tap More. Settings.</p>
+                            </li>
+                            <li>
+                                <p>Tap Site settings. Microphone or Camera.</p>
+                            </li>
+                            <li>
+                                <p>Tap to turn the microphone or camera on or off. If you find the site you want to use under Blocked, tap the site. Allow.</p>
+                            </li>
+                            <li>
+                                <p>Refresh the page to apply the changes.</p>
+                            </li>
+                        </ol>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <p>When prompted, click the "Start Recording" button. You will see a red dot in the next to the text in the tab (Where you can see "Welcome" now). This means the microphone is active and you can start talking. When you finish speaking, the system will stop recording automatically and process your speech. Please, allow the system to process your speech for a couple and seconds. You will then hear the reply.</p>
+            </li>
+        </ol>
+    </div>
+    <div class="next-button-container">
+        <a class="modeButton" href="/options">Continue</a>
+    </div>
+</div>
+{% endblock %}

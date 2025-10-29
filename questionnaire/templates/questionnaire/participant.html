@@ -1,0 +1,63 @@
+{% extends "questionnaire/base.html" %}
+
+{% block header %}
+  <h1>{% block title %}Choose the option{% endblock %}</h1>
+{% endblock %}
+  
+
+{% block content %}
+<div class="container">
+    <h1 class="title">About you</h1>
+    <span>A couple of questions about you</span>
+    
+    <form action="" method="post">
+      {% csrf_token %}
+      <p>
+        {{ form.age.label }}
+        {{ form.age }}
+        {% for error in form.age.errors %}
+            <span style="color: red;">{{ error }}</span>
+        {% endfor %}
+      </p>
+      <p>
+        <div class="radio-container">
+          <div class="radio-options">
+            {{ form.sex.label }}
+            {{ form.sex }}
+          </div>
+            {% for error in form.sex.errors %}
+              <span style="color: red;">{{ error }}</span>
+            {% endfor %}
+        </div>
+      </p>
+      <p>
+        <div class="radio-container">
+          <div class="radio-options">
+            {{ form.education.label }}
+            {{ form.education }}
+          </div>
+            {% for error in form.education.errors %}
+              <span style="color: red;">{{ error }}</span>
+            {% endfor %}
+        </div>
+      </p>
+
+      <p>
+        <div class="radio-container">
+          <div class="radio-options">
+            {{ form.country.label }}
+            {{ form.country }}
+          </div>
+            {% for error in form.country.errors %}
+              <span style="color: red;">{{ error }}</span>
+            {% endfor %}
+        </div>
+      </p>
+      <br>
+
+      <div class="submit-button">
+        <input class="modeButton" type="submit" value="Submit">
+      </div>
+    </form>
+</div>
+{% endblock %}

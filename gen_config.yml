@@ -1,0 +1,10 @@
+---
+whisper_model: small # large-v3 for big systems
+vocoder: voice_model/vocos
+llm_model: llama3.1:latest
+voice_model: "voice_model/model_last.pt"
+vocab: "voice_model/vocab.txt"
+audios_dir: "generated_audios"
+speaker_data:
+  ref_audio: voice_model/ref_file.wav
+  ref_text: "we have just been through an intense election and emotions are high, but now tempers must be cooled and calm restored."
