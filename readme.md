@@ -1,5 +1,9 @@
 This is a simplified version of the web server used for the paper [Beyond Words: The Influence of Character-Inspired Voices on Human-AI Dialogue System](https://doi.org/10.1080/10447318.2025.2508315).
 
+## Video sample
+
+https://github.com/user-attachments/assets/a44e6058-1260-4dc3-9be7-ee7ff2aa8855
+
 # Requirements
 
 This server was made with Python 3.10.12. It is recommended to use a virtual enviroment. After setting it up, install the required files using
